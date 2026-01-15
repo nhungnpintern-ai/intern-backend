@@ -1,16 +1,15 @@
-## 📌 What does this PR do?
-- Briefly describe the changes
+## What does this PR do?
+- Add healthcheck API
 
-## 🧪 How to test?
-- Run the backend locally
+## How to test?
+- Run server locally
 - GET /api/health
 - Expect 200 OK with {"status":"ok"}
 
-## 📷 Evidence
-- Postman collection attached or screenshots
+## Evidence
+- Postman collection attached
 
-## ✅ Checklist
+## Checklist
 - [ ] Code runs locally
 - [ ] API tested
 - [ ] Postman collection updated
-- [ ] Documentation updated
